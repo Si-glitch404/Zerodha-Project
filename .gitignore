@@ -1,0 +1,17 @@
+# node_modules
+node_modules/
+*/node_modules/
+
+# env files
+.env
+**/.env
+
+# build / output
+build/
+dist/
+
+# system / editor files
+.DS_Store
+.vscode/
+*.log
+GITIGNORE
